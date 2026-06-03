@@ -1095,7 +1095,7 @@ export default function Home() {
                   </div>
                   <div className="card">
                     <div className="card-header"><span className="card-title">School Info</span></div>
-                    <div className="form-group"><label className="form-label">{mn.admin.schoolInfo}</label><input className="form-input" value="Greenwood Academy" readOnly /></div>
+                    <div className="form-group"><label className="form-label">{mn.admin.schoolInfo}</label><input className="form-input" value="Shine Unuudur" readOnly /></div>
                     <div className="form-group"><label className="form-label">{mn.admin.lateThreshold}</label><input className="form-input" value="2025–2026" readOnly /></div>
                     <button className="btn btn-primary btn-sm" onClick={() => showNotification(mn.notifications.saved, "success")}><i className="ti ti-check" /> {mn.admin.save}</button>
                   </div>
